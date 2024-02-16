@@ -6,16 +6,16 @@ This is the wiki for the OOPs-I-Pushed-To-Main CMPUT 301 Project
 
 # User Stories
 ### Organizers
-[US 01.01.01](/user/project/issues/1)\
-[US 01.01.02](/user/project/issues/2)\
-[US 01.02.01](/user/project/issues/3)\
-[US 01.03.01](/user/project/issues/4)\
-[US 01.04.01](/user/project/issues/5)\
-[US 01.05.01](/user/project/issues/6)\
-[US 01.06.01](/user/project/issues/7)\
-[US 01.07.01](/user/project/issues/8)\
-[US 01.08.01](/user/project/issues/9)\
-[US 01.09.01](/user/project/issues/10)
+[US 01.01.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/1)\
+[US 01.01.02](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/2)\
+[US 01.02.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/3)\
+[US 01.03.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/4)\
+[US 01.04.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/5)\
+[US 01.05.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/6)\
+[US 01.06.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/7)\
+[US 01.07.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/8)\
+[US 01.08.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/9)\
+[US 01.09.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/10)
 
 ### Attendees
 [US 02.01.01](/user/project/issues/11)\
