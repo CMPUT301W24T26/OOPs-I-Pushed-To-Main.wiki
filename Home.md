@@ -6,37 +6,37 @@ This is the wiki for the OPPs-I-Pushed-To-Main CMPUT 301 Project
 
 # User Stories
 ### Organizers
-[US 01.01.01](/user/project/issues/1)
-[US 01.01.02](/user/project/issues/2)
-[US 01.02.01](/user/project/issues/3)
-[US 01.03.01](/user/project/issues/4)
-[US 01.04.01](/user/project/issues/5)
-[US 01.05.01](/user/project/issues/6)
-[US 01.06.01](/user/project/issues/7)
-[US 01.07.01](/user/project/issues/8)
-[US 01.08.01](/user/project/issues/9)
-[US 01.09.01](/user/project/issues/10)
+[US 01.01.01](/user/project/issues/1)\
+[US 01.01.02](/user/project/issues/2)\
+[US 01.02.01](/user/project/issues/3)\
+[US 01.03.01](/user/project/issues/4)\
+[US 01.04.01](/user/project/issues/5)\
+[US 01.05.01](/user/project/issues/6)\
+[US 01.06.01](/user/project/issues/7)\
+[US 01.07.01](/user/project/issues/8)\
+[US 01.08.01](/user/project/issues/9)\
+[US 01.09.01](/user/project/issues/10)\
 
 ### Attendees
-[US 02.01.01](/user/project/issues/11)
-[US 02.02.01](/user/project/issues/12)
-[US 02.02.02](/user/project/issues/13)
-[US 02.02.03](/user/project/issues/14)
-[US 02.03.01](/user/project/issues/15)
-[US 02.04.01](/user/project/issues/16)
-[US 02.05.01](/user/project/issues/17)
-[US 02.06.01](/user/project/issues/18)
+[US 02.01.01](/user/project/issues/11)\
+[US 02.02.01](/user/project/issues/12)\
+[US 02.02.02](/user/project/issues/13)\
+[US 02.02.03](/user/project/issues/14)\
+[US 02.03.01](/user/project/issues/15)\
+[US 02.04.01](/user/project/issues/16)\
+[US 02.05.01](/user/project/issues/17)\
+[US 02.06.01](/user/project/issues/18)\
 
 ### Both
-[US 03.02.01](/user/project/issues/19)
+[US 03.02.01](/user/project/issues/19)\
 
 ### Administrator
-[US 04.01.01](/user/project/issues/20)
-[US 04.02.01](/user/project/issues/21)
-[US 04.03.01](/user/project/issues/22)
-[US 04.04.01](/user/project/issues/23)
-[US 04.05.01](/user/project/issues/24)
-[US 04.06.01](/user/project/issues/25)
+[US 04.01.01](/user/project/issues/20)\
+[US 04.02.01](/user/project/issues/21)\
+[US 04.03.01](/user/project/issues/22)\
+[US 04.04.01](/user/project/issues/23)\
+[US 04.05.01](/user/project/issues/24)\
+[US 04.06.01](/user/project/issues/25)\
 
 # GUI Storyboard
 
