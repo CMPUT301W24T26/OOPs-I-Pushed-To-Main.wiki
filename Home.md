@@ -38,7 +38,7 @@ This is the wiki for the OPPs-I-Pushed-To-Main CMPUT 301 Project
 [US 04.05.01](/user/project/issues/24)\
 [US 04.06.01](/user/project/issues/25)
 
-# GUI Storyboard
+# User Interface Mockups and Storyboard Sequences
 
 # Meetings
 
