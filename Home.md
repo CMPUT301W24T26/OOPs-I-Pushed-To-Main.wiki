@@ -41,5 +41,7 @@ This is the wiki for the OPPs-I-Pushed-To-Main CMPUT 301 Project
 # User Interface Mockups and Storyboard Sequences
 
 # Meetings
+### Sprint 1 (Feb 6 - Feb 16, 2024)
+[Planning](/)\
 
 
