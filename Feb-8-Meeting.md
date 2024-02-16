@@ -2,7 +2,7 @@
 * Went over the requirements for the overall project
 * Discussion about how the app works
 * Went over the deliverables for part 2
-**   Talked over the basic flow for the app (home screen and flow)
+    * Talked over the basic flow for the app (home screen and flow)
 * Created a team Figma project to create GUI mockups
 * Meeting Thursdays at 8 pm
 
