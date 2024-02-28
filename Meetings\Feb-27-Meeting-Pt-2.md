@@ -13,16 +13,17 @@
 
 ## Tasks:
 * Ningze
-- Events page (Create event, show list of events, etc.)
+  - Events page (Create event, show list of events, etc.)
 * Manjot
-- Landing Page (Info, image uploading)
+  - Landing Page (Info, image uploading)
 * Justin 
-- Attendees Personal Info Page
+  - Attendees Personal Info Page
 * Aidan
-- QR Code
+  - QR Code
 * Aiden
-- Notifications
+  - Notifications
 * Reyhan 
+  - Admin Page/Float
     
 
 
