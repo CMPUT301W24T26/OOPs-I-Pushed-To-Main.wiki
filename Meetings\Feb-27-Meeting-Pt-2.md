@@ -18,9 +18,9 @@
   - Landing Page (Info, image uploading)
 * Justin 
   - Attendees Personal Info Page
-* Aidan
+* Matteo
   - QR Code
-* Aiden
+* Aidan
   - Notifications
 * Reyhan 
   - Admin Page/Float
