@@ -6,7 +6,7 @@
 * Justin
 * Ningze
 
-# Type of Meeting: Standup with TA
+# Type of Meeting: Retrospective
 
 # Project Part 3:
 * Discussed project so far with TA
@@ -22,7 +22,7 @@
   - Wiki
     - Move Story Points to other wiki page, so main page should be cleaner
 
-*What to keep in mind?
+* What to keep in mind?
 
 * Must complete 50% by deadline
 
