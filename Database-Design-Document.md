@@ -1,7 +1,7 @@
 Note: There may be some missing fields, add as necessary and update this document.
 
 ## Example:
-### Collection (Document Names):
+### Collection (Document Name):
 General notes (optional)
 * Field - explanation (optional)
 
