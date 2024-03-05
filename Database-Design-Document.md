@@ -29,6 +29,8 @@ General notes (optional)
 * address
 * homepage
 * profile picture
+* phone number
+* email
 * event UID - checked in events
 * preferences/settings? - maybe store on device?
 * profile type (attendee, organizer, admin)
