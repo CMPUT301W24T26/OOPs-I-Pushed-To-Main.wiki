@@ -42,7 +42,7 @@ General notes (optional)
 * attached event/user - user is for device profile switching (optional)
 
 ### Annoucements (Annoucement UID"ANMT-##########"):
-Need to show these to the user if they miss them. Can also use for notifcations probably.
+Need to show these to the user if they miss them. Firebase automatically sends notifications when created
 * annoucement title
 * annoucement body
 * announcment image - image UID
