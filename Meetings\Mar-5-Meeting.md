@@ -60,6 +60,7 @@
   - Database integration (temporary keys)
   - Help with new backlog
   - Make new project
+  - Generate UID
 * Reyhan 
   - Javadocs/Tests
   - Database integration (temporary keys)
