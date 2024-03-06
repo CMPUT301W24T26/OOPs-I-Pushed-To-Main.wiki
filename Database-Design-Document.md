@@ -43,9 +43,9 @@ General notes (optional)
 
 ### Annoucements (Annoucement UID"ANMT-##########"):
 Need to show these to the user if they miss them. Can also use for notifcations probably.
-* announcment image - image UID
 * annoucement title
-* annoucement details
+* annoucement body
+* announcment image - image UID
 * linked event - event UID
 
 ### Images (Image UID "IMGE-##########"):
