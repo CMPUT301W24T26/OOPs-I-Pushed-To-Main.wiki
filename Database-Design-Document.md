@@ -58,3 +58,4 @@ Makes it easier to show a list of all images
 ## Notes:
 * Can store list of attendees in an event or list of events attended by an attendee
 * Found there was no need for a seperate admin and organizer collection, they would only have 1 field linking to their attendee profile
+* Use whatever way is best to generate the unique identifiers
