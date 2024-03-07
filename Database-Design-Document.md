@@ -32,6 +32,7 @@ General notes (optional)
 * phone number
 * email
 * event UID - checked in events
+* announcements - announcements sent to the user
 * preferences/settings? - maybe store on device?
 * profile type (attendee, organizer, admin)
 * device identifiers - used for profile persistence
@@ -43,10 +44,10 @@ General notes (optional)
 
 ### Annoucements (Annoucement UID"ANMT-##########"):
 Need to show these to the user if they miss them. Firebase automatically sends notifications when created
-* annoucement title
-* annoucement body
-* announcment image - image UID
-* linked event - event UID
+* title: annoucement title (String)
+* body: annoucement body (String)
+* imageId: announcment image - image UID (String)
+* eventId: linked event - event UID (String)
 
 ### Images (Image UID "IMGE-##########"):
 Makes it easier to show a list of all images
