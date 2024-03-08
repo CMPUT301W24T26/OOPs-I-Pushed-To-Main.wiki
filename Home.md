@@ -15,7 +15,9 @@ This is the wiki for the OOPs-I-Pushed-To-Main CMPUT 301 Project
 [US 01.06.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/7)\
 [US 01.07.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/8)\
 [US 01.08.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/9)\
-[US 01.09.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/10)
+[US 01.09.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/10)\
+[US 01.10.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/84)\
+[US 01.11.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/87)\
 
 ### Attendees
 [US 02.01.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/11)\
@@ -25,7 +27,10 @@ This is the wiki for the OOPs-I-Pushed-To-Main CMPUT 301 Project
 [US 02.03.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/15)\
 [US 02.04.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/16)\
 [US 02.05.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/17)\
-[US 02.06.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/18)
+[US 02.06.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/18)\
+[US 02.07.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/91)\
+[US 02.08.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/92)\
+[US 02.09.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/97)
 
 ### Both
 [US 03.02.01](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/issues/19)
