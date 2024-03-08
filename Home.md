@@ -2,7 +2,7 @@
 This is the wiki for the OOPs-I-Pushed-To-Main CMPUT 301 Project
 
 # Object-Oriented Analysis and Design
-[[CRC cards]]
+[[CRC cards]]\
 [[UML class diagram]]
 
 # User Stories
