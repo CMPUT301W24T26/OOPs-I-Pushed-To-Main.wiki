@@ -17,6 +17,7 @@ This is the wiki for the OOPs-I-Pushed-To-Main CMPUT 301 Project
 [[Retrospective|Meetings\Feb 27 Meeting ‐ Retrospective]]
 
 ### Sprint 2 (Feb 16 - March 8, 2024)
-[[Planning|Meetings\Feb 27 Meeting ‐ Planning]]
-
+[[Planning|Meetings\Feb 27 Meeting ‐ Planning]]\
+[[Standup|Meetings\Mar 3 Meeting]]\
+[[Standup|Meetings\Mar 5 Meeting]]
 
