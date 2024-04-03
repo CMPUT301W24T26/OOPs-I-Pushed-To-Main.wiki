@@ -6,7 +6,7 @@
 * Ningze
 
 # Type of Meeting: Planning
-# Deadline: Tuesday April 2
+# Deadline: Thursday April 4
 
 * Everyone
   - Move to new database code
