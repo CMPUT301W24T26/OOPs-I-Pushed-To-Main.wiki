@@ -29,7 +29,7 @@
 - [x] US 02.02.02: Intent Test (Aiden)
 - [x] US 02.02.03: Intent Test (Aiden)
 - [x] US 02.03.01: Done
-- [ ] US 02.04.01: (Announcements Done) – ~Implementation~/Unit Tests/Intent Tests (Matteo)
+- [ ] US 02.04.01: (Announcements Done) – ~Implementation~/Unit Tests/Intent Tests (Aiden)
 - [x] US 02.05.01: Intent Test (Aiden)
 - [x] US 02.06.01: Done
 - [ ] US 02.07.01: Intent Test (Ningze)
