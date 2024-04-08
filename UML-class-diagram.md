@@ -1,1 +1,1 @@
-![UML class diagram](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/blob/main/doc/UML-Diagram-Final.drawio)
+![UML class diagram](https://github.com/CMPUT301W24T26/OOPs-I-Pushed-To-Main/blob/main/doc/UML-Diagram-Final.drawio.png)
