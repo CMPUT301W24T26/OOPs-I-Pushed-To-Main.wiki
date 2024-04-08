@@ -6,7 +6,7 @@
 * Justin
 * Ningze
 
-# Type of Meeting: Standup
+# Type of Meeting: Retrospective
 
 * Ningze
   - Javadocs/Tests
