@@ -5,7 +5,7 @@
 * Justin
 * Ningze
 
-# Type of Meeting: Planning
+# Type of Meeting: Standup
 # Deadline: Thursday April 4
 
 * Everyone
